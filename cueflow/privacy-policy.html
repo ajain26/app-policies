@@ -11,40 +11,50 @@
   <header style="margin-bottom:40px;">
     <div style="font-size:14px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#26D9CC;">CueFlow</div>
     <h1 style="margin:8px 0 4px; font-size:34px; line-height:1.2;">Privacy Policy</h1>
-    <p style="margin:0; color:#9AA4B2;">Effective date: November 4, 2026</p>
+    <p style="margin:0; color:#9AA4B2;">Effective date: December 22, 2026</p>
   </header>
 
   <div style="background:#11312F; border-radius:14px; padding:20px 24px; margin-bottom:36px;">
-    <p style="margin:0; font-weight:600; color:#7FF0E6;">The short version: your scripts stay on your device, your voice is recognized on-device and never leaves your iPhone, and your recordings are saved only to your own Photos library. The one exception is the optional AI script writer: if you choose to use it, the topic and details you type are sent to our server and to OpenAI to write your script, and are not stored by us. No account, no analytics, no tracking, no ads.</p>
+    <p style="margin:0; font-weight:600; color:#7FF0E6;">The short version: your scripts stay on your device, your voice is recognized on-device and never leaves your iPhone, and your recordings are saved only to your own Photos library. The one exception is the optional AI script writer: if you choose to use it, the topic and details you type are sent to our server and to OpenAI to write your script, and are not stored by us. From version 1.3.2 the app also sends usage and crash reports, described below. They never contain your scripts, your voice, your recordings or what you ask the AI script writer, and you can switch them off. No account, no tracking, no ads.</p>
   </div>
 
   <h2 style="font-size:22px; margin:36px 0 12px;">Who we are</h2>
   <p style="margin:0 0 16px;">CueFlow is an iOS teleprompter app that follows your voice while you record, developed and operated by Anshul Jain ("we", "us"). This policy explains what information the app handles and how.</p>
 
   <h2 style="font-size:22px; margin:36px 0 12px;">Your scripts stay on your device</h2>
-  <p style="margin:0 0 16px;">Scripts you write, paste, or import, along with your app settings and persona choice, are stored <strong>only in the app's local database on your iPhone</strong> using Apple's SwiftData. They are never transmitted to us, and we have no ability to see, access, or recover them. A script the AI writer drafts for you is stored the same way once you save it.</p>
+  <p style="margin:0 0 16px;">Scripts you write, paste, or import, along with your app settings and persona choice, are stored <strong>only in the app's local database on your iPhone</strong> using Apple's SwiftData. Your scripts are never transmitted to us, and we have no ability to see, access, or recover them. A script the AI writer drafts for you is stored the same way once you save it.</p>
 
   <h2 style="font-size:22px; margin:36px 0 12px;">Voice recognition runs on-device</h2>
   <p style="margin:0 0 16px;">CueFlow's voice-follow feature uses Apple's Speech framework configured for <strong>on-device recognition</strong> (<code>requiresOnDeviceRecognition</code>). Your speech is transcribed transiently, purely to keep the script scrolling at the reading position, and is then discarded. It is never stored, never turned into captions, and <strong>never leaves your iPhone</strong>. There is no cloud transcription and no server involved. If on-device recognition isn't available for your language, the prompter simply falls back to fixed-speed scrolling.</p>
 
   <h2 style="font-size:22px; margin:36px 0 12px;">The optional AI script writer</h2>
-  <p style="margin:0 0 16px;">CueFlow can draft a script for you with AI. This is the only part of the app that uses the internet, and it only runs when you ask it to write a script. The first time you open it, CueFlow explains what is sent and asks for your permission. You can turn it off at any time in Settings.</p>
+  <p style="margin:0 0 16px;">CueFlow can draft a script for you with AI. This is the only part of the app that sends anything you type over the internet, and it only runs when you ask it to write a script. The first time you open it, CueFlow explains what is sent and asks for your permission. You can turn it off at any time in Settings.</p>
   <p style="margin:0 0 16px;"><strong>What is sent.</strong> When you tap Write, the app sends the topic and optional details you typed, plus the persona, length, and tone you picked, to our server. Our server, which runs on Cloudflare Workers, passes them to <strong>OpenAI's API</strong>, which writes the script and returns it to your iPhone.</p>
   <p style="margin:0 0 16px;"><strong>How we count your scripts.</strong> To manage the free allowance and the daily Pro limit, each request also carries one of the following: a random install ID that the app generates (it is not linked to your name or Apple Account), optionally with an Apple DeviceCheck token; or, if you own CueFlow Pro, Apple's signed record of your Pro purchase, which includes a transaction ID but not your name, payment details, or Apple Account.</p>
   <p style="margin:0 0 16px;"><strong>What we keep.</strong> We do not store or log your topics, details, or scripts. Our server keeps only counters: how many free scripts each install ID has used, how many scripts each Pro purchase has written today, and a daily total.</p>
   <p style="margin:0 0 16px;"><strong>OpenAI.</strong> Under OpenAI's API terms, requests are not used to train its models and may be retained for up to 30 days to detect abuse, after which they are deleted. See <a href="https://openai.com/policies/privacy-policy/" style="color:#26D9CC;">OpenAI's privacy policy</a>.</p>
-  <p style="margin:0 0 16px;">If you never use the AI script writer, nothing is sent.</p>
+  <p style="margin:0 0 16px;">If you never use the AI script writer, nothing you type is sent.</p>
 
   <h2 style="font-size:22px; margin:36px 0 12px;">Camera, microphone, and your recordings</h2>
   <p style="margin:0 0 16px;">When you record, CueFlow uses the camera and microphone to capture your take. The resulting video is saved <strong>only to your own Photos library</strong> (with add-only access, so CueFlow cannot read your existing photos). We never receive, upload, or store a copy of your footage. What you do with a saved video afterward is entirely up to you.</p>
 
+  <h2 style="font-size:22px; margin:36px 0 12px;">Usage and crash reports</h2>
+  <p style="margin:0 0 16px;">From version 1.3.2, CueFlow uses Google Analytics for Firebase and Firebase Crashlytics, services provided by Google, to learn which features are used and what goes wrong. They receive:</p>
+  <ul style="margin:0 0 16px; padding-left:22px;">
+    <li style="margin-bottom:8px;">Which screens and buttons are used, and whether a feature worked: for example that a recording started, how long it was and whether it was saved, or that the AI script writer answered and how long it took.</li>
+    <li style="margin-bottom:8px;">Purchase events: that CueFlow Pro was offered, and whether the purchase completed.</li>
+    <li style="margin-bottom:8px;">Crash reports and basic device information, such as the iPhone model and system version.</li>
+    <li style="margin-bottom:8px;">An installation identifier created by Firebase, and a general location (country or city) that Google derives from your network address. The advertising identifier is not used.</li>
+  </ul>
+  <p style="margin:0 0 16px;">They never receive your scripts or their titles, your voice or what you said, your recordings, the topic and details you give the AI script writer, what it writes, or which persona you picked. This information is not linked to your name or to an account, is not used for advertising and is not sold. You can turn the reports off in the app: open Settings and switch off "Usage and crash reports". Google's <a href="https://policies.google.com/privacy" style="color:#26D9CC;">Privacy Policy</a> explains how Google handles this information.</p>
+
   <h2 style="font-size:22px; margin:36px 0 12px;">What we do not do</h2>
   <ul style="margin:0 0 16px; padding-left:22px;">
     <li style="margin-bottom:8px;">We do <strong>not</strong> require or offer accounts, logins, or registration.</li>
-    <li style="margin-bottom:8px;">We do <strong>not</strong> use analytics, crash reporting, or advertising SDKs.</li>
+    <li style="margin-bottom:8px;">We do <strong>not</strong> use advertising SDKs or show ads.</li>
     <li style="margin-bottom:8px;">We do <strong>not</strong> track you across apps or websites, and we do not use identifiers for tracking.</li>
     <li style="margin-bottom:8px;">We do <strong>not</strong> send your voice, recordings, or saved scripts to any server. Only the text you type into the AI script writer is sent, and only when you ask it to write a script.</li>
-    <li style="margin-bottom:8px;">We do <strong>not</strong> sell or rent your information. The only party it is shared with is OpenAI, as described above, solely to write your script.</li>
+    <li style="margin-bottom:8px;">We do <strong>not</strong> sell or rent your information. It is shared only with OpenAI, solely to write your script, and with Google, solely for the usage and crash reports, both as described above.</li>
   </ul>
 
   <h2 style="font-size:22px; margin:36px 0 12px;">Purchases</h2>

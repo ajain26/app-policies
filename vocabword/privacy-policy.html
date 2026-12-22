@@ -146,7 +146,7 @@
 
     <main class="container">
         <article class="content">
-            <p class="last-updated"><strong>Last updated:</strong> July 19, 2026</p>
+            <p class="last-updated"><strong>Last updated:</strong> December 22, 2026</p>
 
             <h2>Introduction</h2>
             <p>Welcome to Vocabword. We respect your privacy and are committed to protecting your personal data. This
@@ -169,20 +169,34 @@
             <h2>We Do NOT Collect</h2>
             <ul>
                 <li>Personal identification information</li>
-                <li>Location data</li>
+                <li>Your precise location</li>
                 <li>Contact information</li>
                 <li>Browsing history</li>
             </ul>
 
-            <h2>Analytics &amp; Tracking</h2>
-            <p>Vocabword contains <strong>no advertising, no tracking, and no third-party analytics SDKs</strong>.
-                Diagnostic events are recorded locally on your device using Apple's system logging and are never
-                transmitted to us or anyone else. Our App Privacy label reflects this: data is not used to track
-                you.</p>
+            <h2>Usage and Crash Reports</h2>
+            <p>Vocabword contains <strong>no advertising and no tracking across other companies' apps</strong>. From
+                version 2.6.4, it uses Google Analytics for Firebase and Firebase Crashlytics, services provided by
+                Google, to learn which features are used and what goes wrong. They receive:</p>
+            <ul>
+                <li>Which screens and buttons are used, and whether a feature worked</li>
+                <li>That a quiz or the daily puzzle was finished and how long it took, never the result, and which of
+                    the app's own word categories were opened or chosen</li>
+                <li>Purchase events: which plan, and whether the purchase completed</li>
+                <li>Crash reports and basic device information, such as the device model and system version</li>
+                <li>An installation identifier created by Firebase, and a general location (country or city) that
+                    Google derives from your network address. The advertising identifier is not used</li>
+            </ul>
+            <p>They never receive the words you see, save, search for or write, your lists, the themes you type into
+                Smart Suggest, your name, your quiz scores, your level or your Vocab Score. This information is not
+                linked to your name or to an account, is not used for advertising and is not sold. You can turn the
+                reports off in the app: open Settings and switch off "Usage and crash reports". Google's <a
+                    href="https://policies.google.com/privacy">Privacy Policy</a> explains how Google handles this
+                information.</p>
 
             <h2>Data Storage</h2>
             <p>All your learning data is stored locally on your device. We do not upload or sync your personal learning
-                progress to external servers. Your data remains private and under your control.</p>
+                progress to external servers. It remains private and under your control.</p>
 
             <h2>Third-Party Services</h2>
             <p>Our app may use the following third-party services:</p>
@@ -192,6 +206,7 @@
                     app requests an audio recording of that word from this service. Only the word itself is sent — never
                     any personal data or identifier. If the request fails, your device's built-in speech is used
                     instead.</li>
+                <li><strong>Google Firebase:</strong> For the usage and crash reports described above</li>
             </ul>
             <p>These services have their own privacy policies governing the use of your information.</p>
 
